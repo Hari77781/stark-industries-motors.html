@@ -1,0 +1,214 @@
+/* for Responsive Target the ROW Code (display:grid) */
+/* MOBILE */
+@media (max-width: 576px) {
+
+    .grid-1,
+    .grid-2,
+    .grid-3,
+    .grid-4 {
+        grid-template-columns: 1fr;
+        padding: 0rem 1rem;
+    }
+
+    .navBarBarBlock .hamburgerIcon {
+        display: block;
+        position: absolute;
+        top: 3.5rem;
+        right: 2rem;
+        cursor: pointer;
+    }
+
+    .navBarBox1 {
+        flex-direction: column;
+        display: none;
+        width: 100%;
+        align-items: end;
+    }
+
+    #iconToggle:checked~.navBarBox1 {
+        display: flex;
+    }
+
+    #iconToggle:checked~.navBarBox1 li:hover {
+        cursor: pointer;
+    }
+
+    #iconToggle:checked~.navBarBox1 li:hover a {
+        color: #ffffff;
+        font-weight: 500;
+    }
+
+    .links {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .heroSectionBox h1 {
+        font-size: 2.5rem; /* Fixed */
+        font-weight: 900;
+        line-height: 1;
+    }
+
+    .heroSectionBox p {
+        font-size: 1.2rem;
+    }
+
+    .menuBox {
+        text-align: start;
+        margin: 0rem 3rem;
+    }
+
+    .menuBox1 h2 {
+        font-size: 4rem;
+        font-weight: 900;
+    }
+
+    .menuBox1 p {
+        font-size: 1.2rem;
+    }
+
+    .menuBlock1 {
+        display: flex;
+        align-items: center;
+        justify-content: start;
+    }
+
+    .facilityBox h2 {
+        font-size: 3rem; /* Fixed */
+        margin: 0rem 0rem 3rem;
+    }
+
+    .gallery {
+        padding: 0rem 2rem;
+    }
+
+    .team {
+        padding: 0rem 1rem; /* Fixed */
+    }
+
+    .popularMenu {
+        padding: 0rem 2rem;
+    }
+
+    .facilityMenuBox p {
+        font-size: 2rem;
+        margin: 1rem 0rem;
+    }
+
+    .popularMenuBox p {
+        margin: 0rem 0rem 2rem;
+    }
+
+    .contactBox img {
+        width: 100%;
+        height: auto; /* Fixed */
+        display: block;
+    }
+
+    .contactIcon h6 {
+        font-size: 2rem;
+        margin: 0rem 0rem 1rem;
+    }
+
+    .contactIcon p {
+        margin: 0rem 0rem 0.5rem;
+    }
+}
+
+/* TABLET */
+@media (min-width: 577px) and (max-width: 768px) {
+
+    .grid-1,
+    .grid-3,
+    .grid-4 {
+        grid-template-columns: 1fr 1fr;
+        padding: 0rem 1rem;
+    }
+
+    .grid-2 {
+        grid-template-columns: 1fr;
+        padding: 0rem 1rem;
+    }
+
+    .heroSection h1 {
+        font-size: 3rem;
+    }
+
+    .menuBlock {
+        margin: 0px 2rem;
+    }
+
+    .menuBlock1 h2 {
+        margin: 0rem 0rem 1rem;
+    }
+
+    .headerBlock h2 {
+        margin: 0rem 0rem 1rem;
+    }
+
+    .facility h6 {
+        margin: 1rem 0rem;
+        font-size: 2rem;
+    }
+
+    p {
+        margin: 0rem 0rem 2rem;
+    }
+
+    .popularMenuContainer {
+        max-width: 70.2rem;
+        width: 100%;
+        padding-right: 1.5rem;
+        padding-left: 1.5rem;
+        margin-right: auto;
+        margin-left: auto;
+    }
+
+    .galleryBody1 {
+        padding: 0rem 2rem;
+        margin: 0.5rem 1.5rem;
+    }
+}
+
+/* SMALL LAPTOP */
+@media (min-width:769px) and (max-width:992px) {
+
+    .grid-1,
+    .grid-2,
+    .grid-3 {
+        grid-template-columns: 1fr 1fr;
+        padding: 0rem 1rem;
+    }
+
+    .grid-4 {
+        grid-template-columns: repeat(4, 1fr);
+        padding: 0rem 1rem;
+    }
+
+    .heroSectionBox h1 {
+        font-size: 5rem;
+    }
+
+    .menuBox1 h2 {
+        margin: 0rem 0rem 1rem;
+    }
+
+    .headerBlock h2 {
+        margin: 0rem 0rem 1rem;
+    }
+
+    .facility p {
+        font-size: 2rem;
+        margin: 1rem 0rem;
+    }
+}
+
+/* LARGE LAPTOP */
+@media (min-width:993px) and (max-width:1200px) {
+
+}
+
+/* DESKTOP */
+@media (min-width:1200px) {
+
+}
